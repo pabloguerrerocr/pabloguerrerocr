@@ -130,8 +130,7 @@ months, detected and excluded with an objective rule. 44 automated tests.
 Johansen), Granger causality, regression models, machine learning
 (regularization, tree ensembles, time-series cross-validation, imbalanced classification).
 
-**Official statistics:** balance of payments (BPM6), OECD Benchmark Definition
-(BD4), foreign direct investment, international accounts.
+**Official statistics:** balance of payments (BPM6), international accounts.
 
 ---
 
@@ -270,8 +269,7 @@ regla objetiva. 44 pruebas automatizadas.
 Johansen), causalidad de Granger, modelos de regresión, machine learning
 (regularización, ensambles de árboles, validación cruzada temporal, clasificación desbalanceada).
 
-**Estadística oficial:** balanza de pagos (MBP6), OCDE Benchmark Definition (BD4),
-inversión extranjera directa, cuentas internacionales.
+**Estadística oficial:** balanza de pagos (MBP6), cuentas internacionales.
 
 ### Cómo trabajo
 
